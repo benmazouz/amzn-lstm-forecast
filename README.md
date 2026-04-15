@@ -20,7 +20,7 @@ Amazon is one of the largest publicly traded companies by market capitalization.
   -	Recommended: NVIDIA GPU with CUDA 11+ for faster training
 
 ### Installation
-  - Clone the repository and install dependencies:
+Clone the repository and install dependencies:
    ```bash
   git clone https://github.com/benmazouz/amzn-lstm-forecast.git
   cd amzn-lstm-forecast
@@ -28,11 +28,11 @@ Amazon is one of the largest publicly traded companies by market capitalization.
   ```
 
 ### Running the Pipeline
-  - To run with the built-in synthetic data
+To run with the built-in synthetic data
   ```bash
   python lstm_forecast.py
   ```
-  - To use real AMZN data via yfinance, download the csv file directly to the current folder:
+To use real AMZN data via yfinance, download the csv file directly to the current folder:
   ```bash
   import yfinance as yf
   df = yf.download('AMZN', start='2010-01-01', end='2026-01-01')
